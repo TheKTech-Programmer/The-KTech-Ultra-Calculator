@@ -1,0 +1,19 @@
+KTech Ultra Calculator License
+
+Copyright (c) 2026
+Kabbya Roy Choudhury
+The KTech
+
+Permission is granted to use this software for:
+- Personal use
+- Educational use
+- School projects
+
+You may not:
+- Claim this software as your own
+- Sell this software without permission
+- Remove original credits
+
+This software is provided "as is" without warranty.
+
+Thank you for supporting The KTech.
